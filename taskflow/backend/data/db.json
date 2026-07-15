@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Demo User",
+      "email": "demo@taskflow.com",
+      "password": "$2a$10$eImiTXuWVxfM37uY4JANjQ==PLACEHOLDER"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "userId": "u1",
+      "title": "Finish internship project",
+      "description": "Submit the full stack app before the deadline",
+      "status": "in-progress",
+      "createdAt": "2026-07-14T10:00:00.000Z"
+    },
+    {
+      "id": "t2",
+      "userId": "u1",
+      "title": "Prepare presentation",
+      "description": "Slides explaining frontend, backend, database and auth",
+      "status": "pending",
+      "createdAt": "2026-07-14T11:00:00.000Z"
+    }
+  ]
+}
